@@ -1,7 +1,7 @@
 {
- "versionCode": 36,
- "versionName": "2.7.9",
+ "versionCode": 39,
+ "versionName": "2.8.2",
  "url": "https://github.com/eyad-farhi-2010/eyad-farhi-2010.github.io/releases/latest/download/malath-ameen.apk",
- "fileName": "malath-ameen-2.7.9.apk",
- "notes": "مفيش صوتين بيشتغلوا فوق بعض أو ورا بعض. الأذان له الأولوية وبيوقف أي صوت تاني، وتنبيه «اقتربت صلاة» بقى صوت واحد، ولو التنبيه وصل متأخر بييجي إشعار من غير صوت."
+ "fileName": "malath-ameen-2.8.2.apk",
+ "notes": "أسماء السور جوه إطارها، البسملة بحجم ثابت، الصفحة مش بتفضل فاضية، التقليب أخف، والوضع الإنجليزي كامل."
 }
